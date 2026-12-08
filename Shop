@@ -1,0 +1,28 @@
+
+shop = {
+    "laptop": 5,
+    "mobile": 10,
+    "mouse": 8,
+    "keyboard": 4
+}
+
+# Update product count
+shop["laptop"] = 7
+
+# Delete a product
+del shop["mouse"]
+
+# Add a new product
+shop["headphone"] = 6
+
+# Check product availability
+product = input("Enter product name: ")
+
+if product in shop:
+    print("Product is available")
+    print("Count:", shop[product])
+else:
+    print("Product is not available")
+
+# Show warehouse
+print("Warehouse:", shop)
